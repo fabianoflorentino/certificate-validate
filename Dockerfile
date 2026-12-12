@@ -56,7 +56,7 @@ COPY scripts/ /usr/local/bin/dev-scripts/
 ENTRYPOINT ["/bin/bash"]
 
 # ---------- Stage: production (runtime image) --------------------------------
-FROM alpine:3.24 AS production
+FROM alpine:3.25 AS production
 
 RUN adduser -D -u 1000 appuser
 
