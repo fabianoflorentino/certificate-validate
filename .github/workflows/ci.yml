@@ -49,7 +49,7 @@ jobs:
       - name: Lint with golangci-lint
         uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.12.2
+          version: v2.16.0
           args: --timeout=5m
 
       - name: Lint with go vet
