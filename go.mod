@@ -1,6 +1,6 @@
 module github.com/fabianoflorentino/certificate-validate
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/prometheus/client_golang v1.25.0
